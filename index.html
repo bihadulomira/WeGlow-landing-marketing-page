@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WeGlow — Care that understands you</title>
+<meta name="description" content="WeGlow is an AI-powered skin and hair care platform, personalised for the climate you actually live in. Made for everyone in Sri Lanka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">WeGlow</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#routine">Your routine</a>
+      <a href="#products">Products</a>
+      <a href="#why">Why WeGlow</a>
+    </nav>
+    <a href="#start" class="btn btn-nav">Start analysis</a>
+    <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav-mobile" id="navMobile">
+    <a href="#how-it-works">How it works</a>
+    <a href="#features">Features</a>
+    <a href="#routine">Your routine</a>
+    <a href="#products">Products</a>
+    <a href="#why">Why WeGlow</a>
+    <a href="#start" class="btn btn-primary">Start analysis</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= 1. HERO ================= -->
+<section class="hero" id="hero">
+  <div class="hero-ring" aria-hidden="true">
+    <svg viewBox="0 0 600 600" class="ring-svg">
+      <circle class="ring-track" cx="300" cy="300" r="260"/>
+      <circle class="ring-arc ring-arc--uv" cx="300" cy="300" r="260"/>
+      <circle class="ring-track" cx="300" cy="300" r="210"/>
+      <circle class="ring-arc ring-arc--humid" cx="300" cy="300" r="210"/>
+    </svg>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">AI-powered &nbsp;·&nbsp; Made for everyone &nbsp;·&nbsp; Designed for Sri Lanka</p>
+      <h1 class="hero-headline">Care that<br><em>understands</em> you.</h1>
+      <p class="hero-sub">One selfie. A clearer understanding of your skin, your hair, and the climate around you.</p>
+      <div class="hero-ctas">
+        <a href="#start" class="btn btn-primary">Start my analysis</a>
+        <a href="#how-it-works" class="btn btn-ghost">See how it works</a>
+      </div>
+    </div>
+
+    <div class="hero-photos reveal reveal-delay-1">
+      <figure class="hero-photo hero-photo--a">
+        <img src="https://picsum.photos/seed/weglow-hero-man/700/900" alt="A man with clear, healthy skin, one of WeGlow's users">
+      </figure>
+      <figure class="hero-photo hero-photo--b">
+        <img src="https://picsum.photos/seed/weglow-hero-woman/620/780" alt="A woman with clear, healthy skin, one of WeGlow's users">
+      </figure>
+      <div class="hero-chip hero-chip--score">
+        <span class="chip-label">Skin balance</span>
+        <span class="chip-value">86<small>/100</small></span>
+      </div>
+      <div class="hero-chip hero-chip--climate">
+        <span class="chip-label">Today · Colombo</span>
+        <span class="chip-value chip-value--sm">31°C · 78% humidity</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll-cue" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- ================= 2. INTRO / BRAND STATEMENT ================= -->
+<section class="intro" id="intro">
+  <div class="section-inner intro-grid">
+    <p class="eyebrow eyebrow--dark">The idea</p>
+    <h2 class="section-headline reveal">Not another<br>generic skincare routine.</h2>
+    <div class="intro-body reveal reveal-delay-1">
+      <p>Colombo heat. Coastal humidity. Hill-country cool. Tropical sun that doesn't take a day off. Skin and hair behave differently depending on where — and how — you live, and a routine built for a different climate rarely works here the way it should.</p>
+      <p>WeGlow reads your skin and hair from a selfie, listens to your concerns and goals, and factors in the climate around you and what's actually available on Sri Lankan shelves — then brings it together into guidance built around you.</p>
+      <ul class="intro-tags">
+        <li>Selfie-based visual analysis</li>
+        <li>Your preferences &amp; concerns</li>
+        <li>Hair goals</li>
+        <li>Local climate conditions</li>
+        <li>Local product availability</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. HOW WEGLOW WORKS ================= -->
+<section class="how" id="how-it-works">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">The journey</p>
+    <h2 class="section-headline reveal">How WeGlow works</h2>
+
+    <div class="steps">
+      <article class="step reveal">
+        <span class="step-num">01</span>
+        <h3>Upload your selfie</h3>
+        <p>We start with you. Upload a clear selfie and tell us what you'd like to improve.</p>
+      </article>
+      <article class="step reveal reveal-delay-1">
+        <span class="step-num">02</span>
+        <h3>AI skin analysis</h3>
+        <p>WeGlow reads visible characteristics — tone, texture, oiliness, dryness, visible pores and more — to build your profile. This is a cosmetic, visual analysis, not a medical diagnosis.</p>
+      </article>
+      <article class="step reveal reveal-delay-2">
+        <span class="step-num">03</span>
+        <h3>Personalised routine</h3>
+        <p>A morning, evening and weekly routine, generated for your skin — with the reasoning behind every step.</p>
+      </article>
+      <article class="step reveal reveal-delay-3">
+        <span class="step-num">04</span>
+        <h3>Track your progress</h3>
+        <p>Take progress selfies, track consistency, compare over time, and watch your routine evolve with you.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. AI SKIN ANALYSIS SECTION ================= -->
+<section class="analysis" id="features">
+  <div class="section-inner analysis-grid">
+    <div class="analysis-copy reveal">
+      <p class="eyebrow eyebrow--light">The technology</p>
+      <h2 class="section-headline section-headline--light">Your skin,<br>read clearly.</h2>
+      <p class="analysis-text">WeGlow's AI looks at what's visible in your selfie — oil balance, texture, clarity, tone — and turns it into a profile you can actually understand and act on. No jargon. No guesswork. Just a clear starting point.</p>
+    </div>
+
+    <div class="analysis-mock reveal reveal-delay-1">
+      <div class="mock-frame">
+        <div class="mock-header">
+          <span>Your skin profile</span>
+          <span class="mock-dot"></span>
+        </div>
+        <div class="mock-score">
+          <svg viewBox="0 0 160 160" class="mock-gauge">
+            <circle class="gauge-track" cx="80" cy="80" r="68"/>
+            <circle class="gauge-arc" cx="80" cy="80" r="68" id="gaugeArc"/>
+          </svg>
+          <div class="mock-score-text">
+            <span class="mock-score-num" id="scoreNum">86</span>
+            <span class="mock-score-label">Skin balance</span>
+          </div>
+        </div>
+        <div class="mock-bars">
+          <div class="mock-bar">
+            <span>Oil balance</span>
+            <div class="bar-track"><div class="bar-fill" style="--fill:82%">High</div></div>
+          </div>
+          <div class="mock-bar">
+            <span>Texture</span>
+            <div class="bar-track"><div class="bar-fill" style="--fill:74%">Good</div></div>
+          </div>
+          <div class="mock-bar">
+            <span>Clarity</span>
+            <div class="bar-track"><div class="bar-fill" style="--fill:58%">Moderate</div></div>
+          </div>
+        </div>
+        <div class="mock-tags">
+          <span class="mock-label">Visible concerns</span>
+          <div class="mock-pills">
+            <span class="pill">Acne</span>
+            <span class="pill">Dark spots</span>
+            <span class="pill">Uneven tone</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. PRODUCT RECOMMENDATIONS ================= -->
+<section class="products" id="products">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">Recommendations, not a store</p>
+    <h2 class="section-headline">Less searching.<br>More confidence.</h2>
+    <p class="section-lede">Products that make sense for you — matched to your profile, your climate and your goals, not to a shelf of hundreds you have to sort through yourself.</p>
+
+    <div class="product-grid">
+
+      <article class="product-card reveal">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/weglow-product-cleanser/500/500" alt="Spa Ceylon Lotus and Rambutan facial cleanser">
+          <div class="match-ring" data-match="94">
+            <svg viewBox="0 0 64 64"><circle class="match-track" cx="32" cy="32" r="27"/><circle class="match-arc" cx="32" cy="32" r="27"/></svg>
+            <span class="match-num">94%</span>
+          </div>
+        </div>
+        <div class="product-body">
+          <span class="product-brand">Spa Ceylon</span>
+          <h3>Lotus &amp; Rambutan Facial Cleanser</h3>
+          <p class="product-why">Good for:</p>
+          <ul class="product-fit">
+            <li>Oily skin</li>
+            <li>Daily cleansing</li>
+            <li>Humid climate</li>
+          </ul>
+          <div class="product-meta">
+            <span>Rs. 1,850 approx.</span>
+            <span>Available in Sri Lanka</span>
+          </div>
+          <a href="#" class="product-link">View product →</a>
+        </div>
+      </article>
+
+      <article class="product-card reveal reveal-delay-1">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/weglow-product-serum/500/500" alt="Nature's Secrets brightening serum">
+          <div class="match-ring" data-match="89">
+            <svg viewBox="0 0 64 64"><circle class="match-track" cx="32" cy="32" r="27"/><circle class="match-arc" cx="32" cy="32" r="27"/></svg>
+            <span class="match-num">89%</span>
+          </div>
+        </div>
+        <div class="product-body">
+          <span class="product-brand">Nature's Secrets</span>
+          <h3>Brightening Vitamin C Serum</h3>
+          <p class="product-why">Good for:</p>
+          <ul class="product-fit">
+            <li>Uneven tone</li>
+            <li>Dark spots</li>
+            <li>Daily UV exposure</li>
+          </ul>
+          <div class="product-meta">
+            <span>Rs. 2,400 approx.</span>
+            <span>Available in Sri Lanka</span>
+          </div>
+          <a href="#" class="product-link">View product →</a>
+        </div>
+      </article>
+
+      <article class="product-card reveal reveal-delay-2">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/weglow-product-spf/500/500" alt="Link Natural sun protection lotion">
+          <div class="match-ring" data-match="97">
+            <svg viewBox="0 0 64 64"><circle class="match-track" cx="32" cy="32" r="27"/><circle class="match-arc" cx="32" cy="32" r="27"/></svg>
+            <span class="match-num">97%</span>
+          </div>
+        </div>
+        <div class="product-body">
+          <span class="product-brand">Link Natural</span>
+          <h3>Light Daily Sun Protection SPF 50</h3>
+          <p class="product-why">Good for:</p>
+          <ul class="product-fit">
+            <li>High UV exposure</li>
+            <li>Oily &amp; combination skin</li>
+            <li>Everyday wear</li>
+          </ul>
+          <div class="product-meta">
+            <span>Rs. 1,650 approx.</span>
+            <span>Available in Sri Lanka</span>
+          </div>
+          <a href="#" class="product-link">View product →</a>
+        </div>
+      </article>
+
+      <article class="product-card reveal reveal-delay-3">
+        <div class="product-media">
+          <img src="https://picsum.photos/seed/weglow-product-scalp/500/500" alt="Janet scalp and hair tonic">
+          <div class="match-ring" data-match="91">
+            <svg viewBox="0 0 64 64"><circle class="match-track" cx="32" cy="32" r="27"/><circle class="match-arc" cx="32" cy="32" r="27"/></svg>
+            <span class="match-num">91%</span>
+          </div>
+        </div>
+        <div class="product-body">
+          <span class="product-brand">Janet</span>
+          <h3>Scalp Balance Hair Tonic</h3>
+          <p class="product-why">Good for:</p>
+          <ul class="product-fit">
+            <li>Humidity-related scalp oil</li>
+            <li>Fine hair</li>
+            <li>Daily use</li>
+          </ul>
+          <div class="product-meta">
+            <span>Rs. 1,150 approx.</span>
+            <span>Available in Sri Lanka</span>
+          </div>
+          <a href="#" class="product-link">View product →</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. SRI LANKAN CLIMATE FEATURE ================= -->
+<section class="climate" id="climate">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">Built for where you live</p>
+    <h2 class="section-headline">Designed for the climate<br>you actually live in.</h2>
+    <p class="section-lede">Your routine shouldn't be the same in every climate. WeGlow factors in the environment around you — not just your skin.</p>
+
+    <div class="climate-grid">
+      <div class="climate-card reveal">
+        <span class="climate-icon">☀︎</span>
+        <h3>UV exposure</h3>
+        <p>Sri Lanka's sun is intense year-round — your protection needs to match it.</p>
+      </div>
+      <div class="climate-card reveal reveal-delay-1">
+        <span class="climate-icon">≋</span>
+        <h3>Humidity</h3>
+        <p>High moisture in the air changes how oil, sweat and product behave on skin.</p>
+      </div>
+      <div class="climate-card reveal reveal-delay-2">
+        <span class="climate-icon">⌂</span>
+        <h3>Heat</h3>
+        <p>Constant warmth affects breakouts, scalp oil and how heavy a product should feel.</p>
+      </div>
+      <div class="climate-card reveal">
+        <span class="climate-icon">✺</span>
+        <h3>Pollution</h3>
+        <p>City air and dust build up over the day and need to be properly cleared each night.</p>
+      </div>
+      <div class="climate-card reveal reveal-delay-1">
+        <span class="climate-icon">◉</span>
+        <h3>Sweat</h3>
+        <p>Active days and humid commutes change how often — and how — you should cleanse.</p>
+      </div>
+      <div class="climate-card reveal reveal-delay-2">
+        <span class="climate-icon">❄</span>
+        <h3>Air conditioning</h3>
+        <p>Office AC dries skin out in ways the tropical air outside doesn't.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 7. HAIRCARE + FACE SHAPE ================= -->
+<section class="haircare">
+  <div class="section-inner haircare-grid">
+    <div class="haircare-copy reveal">
+      <p class="eyebrow">Beyond skin</p>
+      <h2 class="section-headline">Your face shape.<br>Your best hair.</h2>
+      <p class="section-lede section-lede--left">WeGlow reads your face shape from a selfie and suggests hairstyles that genuinely suit your features — for every face, every hair type.</p>
+
+      <div class="face-shapes">
+        <span>Oval</span><span>Round</span><span>Square</span>
+        <span>Heart</span><span>Oblong</span><span>Diamond</span>
+      </div>
+
+      <p class="haircare-note">Haircare guidance is built around your hair type, scalp concerns, hair goals, climate and lifestyle — not your gender.</p>
+    </div>
+
+    <div class="haircare-photos reveal reveal-delay-1">
+      <figure class="hc-photo hc-photo--a">
+        <img src="https://picsum.photos/seed/weglow-hair-man/520/640" alt="A man with a hairstyle recommended by WeGlow">
+        <figcaption>Square face · textured crop</figcaption>
+      </figure>
+      <figure class="hc-photo hc-photo--b">
+        <img src="https://picsum.photos/seed/weglow-hair-woman/520/640" alt="A woman with a hairstyle recommended by WeGlow">
+        <figcaption>Oval face · soft layers</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. PERSONALISED ROUTINE ================= -->
+<section class="routine" id="routine">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">Built around you</p>
+    <h2 class="section-headline">Your routine,<br>explained.</h2>
+
+    <div class="routine-columns">
+      <div class="routine-col reveal">
+        <h3 class="routine-col-title">Morning routine</h3>
+        <ol class="routine-list">
+          <li>
+            <span class="routine-num">01</span>
+            <div><strong>Gentle cleanser</strong><p>Removes excess oil without over-drying.</p></div>
+          </li>
+          <li>
+            <span class="routine-num">02</span>
+            <div><strong>Targeted serum</strong><p>Helps address uneven tone.</p></div>
+          </li>
+          <li>
+            <span class="routine-num">03</span>
+            <div><strong>Moisturiser</strong><p>Supports skin hydration through the day.</p></div>
+          </li>
+          <li>
+            <span class="routine-num">04</span>
+            <div><strong>Sun protection</strong><p>Essential for Sri Lanka's high UV exposure.</p></div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="routine-col routine-col--dark reveal reveal-delay-1">
+        <h3 class="routine-col-title">Evening routine</h3>
+        <ol class="routine-list">
+          <li>
+            <span class="routine-num">01</span>
+            <div><strong>Cleanse</strong><p>Clears the day's heat, sweat and pollution.</p></div>
+          </li>
+          <li>
+            <span class="routine-num">02</span>
+            <div><strong>Treatment</strong><p>Addresses your specific skin concerns overnight.</p></div>
+          </li>
+          <li>
+            <span class="routine-num">03</span>
+            <div><strong>Moisturise</strong><p>Locks in hydration while you sleep.</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 9. PROGRESS TRACKER ================= -->
+<section class="progress">
+  <div class="section-inner progress-grid">
+    <div class="progress-copy reveal">
+      <p class="eyebrow">Stay consistent</p>
+      <h2 class="section-headline section-headline--light">Small habits.<br>Visible progress.</h2>
+      <p class="analysis-text">Progress selfies, routine consistency, and a clear sense of how far you've come — all in one place.</p>
+    </div>
+
+    <div class="progress-mock reveal reveal-delay-1">
+      <div class="mock-frame mock-frame--progress">
+        <div class="mock-header">
+          <span>Week 08</span>
+          <span class="mock-dot"></span>
+        </div>
+        <div class="progress-stats">
+          <div class="progress-stat">
+            <span class="progress-stat-num">86<small>/100</small></span>
+            <span class="progress-stat-label">Skin balance</span>
+          </div>
+          <div class="progress-stat">
+            <span class="progress-stat-num">82<small>%</small></span>
+            <span class="progress-stat-label">Consistency</span>
+          </div>
+          <div class="progress-stat">
+            <span class="progress-stat-num">18</span>
+            <span class="progress-stat-label">Check-ins</span>
+          </div>
+        </div>
+        <svg viewBox="0 0 320 100" class="progress-chart" preserveAspectRatio="none">
+          <polyline class="progress-line" points="0,80 40,72 80,68 120,55 160,50 200,38 240,32 280,20 320,14"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10. UNISEX BAND ================= -->
+<section class="unisex-band">
+  <div class="section-inner unisex-inner">
+    <h2 class="unisex-headline reveal">Made for everyone.</h2>
+    <p class="unisex-sub reveal reveal-delay-1">Not a men's app. Not a women's app. Your skin, your hair, your routine, your goals — recommendations shaped by your profile, never by assumptions.</p>
+  </div>
+</section>
+
+<!-- ================= 11. WHY WEGLOW ================= -->
+<section class="why" id="why">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">Why WeGlow</p>
+    <h2 class="section-headline">Personal care,<br>without the guesswork.</h2>
+
+    <div class="why-grid">
+      <div class="why-item reveal">
+        <span class="why-num">01</span>
+        <h3>Understand your skin</h3>
+        <p>AI-assisted visual analysis, explained in plain language.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-1">
+        <span class="why-num">02</span>
+        <h3>Climate-aware</h3>
+        <p>Recommendations designed around Sri Lankan conditions.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-2">
+        <span class="why-num">03</span>
+        <h3>Personalised routines</h3>
+        <p>Morning, evening and weekly — built around you.</p>
+      </div>
+      <div class="why-item reveal">
+        <span class="why-num">04</span>
+        <h3>Local product discovery</h3>
+        <p>Find products that actually make sense for you.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-1">
+        <span class="why-num">05</span>
+        <h3>Hair &amp; hairstyle guidance</h3>
+        <p>Face-shape and hair recommendations for everyone.</p>
+      </div>
+      <div class="why-item reveal reveal-delay-2">
+        <span class="why-num">06</span>
+        <h3>Progress tracking</h3>
+        <p>See your journey over time, not just a single snapshot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--Testonomial section -->
+
+<section class="testimonials" id="testimonials">
+  <div class="section-inner">
+    <p class="eyebrow eyebrow--dark">From our users</p>
+    <h2 class="section-headline">Real routines.<br>Real people.</h2>
+
+    <div class="testimonial-grid">
+      <figure class="testimonial-card reveal">
+        <span class="testimonial-quote-mark">"</span>
+        <blockquote>I stopped guessing which serum to buy. WeGlow matched me to something that actually works with Colombo humidity, not against it.</blockquote>
+        <figcaption><strong>Banu, 31</strong><span>Colombo</span></figcaption>
+      </figure>
+
+      <figure class="testimonial-card reveal reveal-delay-1">
+        <span class="testimonial-quote-mark">"</span>
+        <blockquote>The face-shape hair suggestions were spot on, and I loved that the routine explained why each step mattered instead of just listing products.</blockquote>
+        <figcaption><strong>Kushan, 28</strong><span>Kandy</span></figcaption>
+      </figure>
+
+      <figure class="testimonial-card reveal reveal-delay-2">
+        <span class="testimonial-quote-mark">"</span>
+        <blockquote>Finally an app that isn't trying to sell me a 'men's' or 'women's' routine. It just looked at my skin and gave me a plan that made sense.</blockquote>
+        <figcaption><strong>Snduni, 35</strong><span>Galle</span></figcaption>
+      </figure>
+
+      <figure class="testimonial-card reveal reveal-delay-3">
+        <span class="testimonial-quote-mark">"</span>
+        <blockquote>The progress tracker kept me consistent. Seeing my skin balance actually move up week to week made the routine feel worth sticking with.</blockquote>
+        <figcaption><strong>Prathieshna, 33</strong><span>Negombo</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 12. FINAL CTA ================= -->
+<section class="final-cta" id="start">
+  <figure class="final-photo final-photo--a"><img src="https://picsum.photos/seed/weglow-final-man/460/620" alt="A man, one of WeGlow's users"></figure>
+  <figure class="final-photo final-photo--b"><img src="https://picsum.photos/seed/weglow-final-woman/460/620" alt="A woman, one of WeGlow's users"></figure>
+
+  <div class="final-inner reveal">
+    <h2 class="final-headline">Personalised care.<br>Made for your life.</h2>
+    <p class="final-sub">Start with one selfie and discover a simpler way to understand your skin and hair.</p>
+    <div class="hero-ctas hero-ctas--center">
+      <a href="#" class="btn btn-primary btn-large">Start my analysis</a>
+      <a href="#how-it-works" class="btn btn-ghost btn-ghost--light">Learn how it works</a>
+    </div>
+
+    <div class="store-badges">
+      <a href="#" class="store-badge">
+        <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M16.365 1.43c0 1.14-.462 2.116-1.19 2.87-.79.82-2.062 1.462-3.08 1.378-.135-1.09.42-2.24 1.15-2.98.79-.83 2.14-1.44 3.12-1.268zM20.62 17.02c-.55 1.27-.81 1.84-1.52 2.96-1 1.56-2.4 3.5-4.14 3.52-1.55.02-1.95-1-4.05-1-2.1 0-2.54.98-4.09 1.02-1.74.05-3.06-1.68-4.06-3.24-2.28-3.56-2.52-7.75-1.11-9.98.99-1.58 2.56-2.5 4.04-2.5 1.5 0 2.44 1.03 3.68 1.03 1.2 0 1.94-1.03 3.68-1.03 1.32 0 2.72.72 3.72 1.96-3.27 1.79-2.74 6.46.85 7.26z"/>
+        </svg>
+        <span class="store-text">
+          <small>Download on the</small>
+          <strong>App Store</strong>
+        </span>
+      </a>
+      <a href="#" class="store-badge">
+        <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.6 2.2c-.35.35-.55.9-.55 1.6v16.4c0 .7.2 1.25.55 1.6l.1.08L13.1 12v-.2L3.7 2.12l-.1.08z"/>
+          <path d="M16.3 15.2l-3.2-3.2v-.2l3.2-3.2 3.72 2.12c1.07.6 1.07 1.58 0 2.18l-3.72 2.12z" opacity=".75"/>
+          <path d="M16.3 15.2l-3.2-3.2-9.5 9.5c.35.37.93.42 1.58.05L16.3 15.2z" opacity=".9"/>
+          <path d="M16.3 8.8l-11.12-6.55c-.65-.37-1.23-.32-1.58.05l9.5 9.5 3.2-3z" opacity=".9"/>
+        </svg>
+        <span class="store-text">
+          <small>GET IT ON</small>
+          <strong>Google Play</strong>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="section-inner footer-grid">
+    <div class="footer-brand">
+      <span class="nav-logo footer-logo">WeGlow</span>
+      <p>Personalised skin &amp; hair care for everyone, designed for Sri Lanka.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Explore</h4>
+      <a href="#how-it-works">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#products">Products</a>
+      <a href="#">Haircare</a>
+      <a href="#">Progress</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+  <div class="footer-bottom section-inner">
+    <span>© 2026 WeGlow. All rights reserved.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
